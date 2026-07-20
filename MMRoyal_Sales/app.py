@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 st.set_page_config(page_title="MM Royal POS System", layout="wide", page_icon="🍔")
 
 # Constants
-BACKEND_URL = "http://127.0.0.1:8000"  # Update to matching cloud domain on production deploy
+BACKEND_URL = "https://mm-royal-restaurant-management-system.onrender.com"  # Update to matching cloud domain on production deploy
 GOOGLE_FORM_URL = "https://forms.gle/YOUR_GOOGLE_FORM_MOCK_LINK" # Replace with your direct Google Form URL
 
 MENU = {
